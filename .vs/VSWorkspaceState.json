@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\global voice - 15th May sandbox",
+    "\\global voice - 15th May sandbox\\AudioOutputs",
+    "\\global voice - 15th May sandbox\\Controllers",
+    "\\global voice - 15th May sandbox\\Dtos",
+    "\\global voice - 15th May sandbox\\Properties",
+    "\\global voice - 15th May sandbox\\services",
+    "\\global voice - 15th May sandbox\\Uploads"
+  ],
+  "SelectedNode": "\\global voice - 15th May sandbox\\services\\WhisperService.cs",
+  "PreviewInSolutionExplorer": false
+}

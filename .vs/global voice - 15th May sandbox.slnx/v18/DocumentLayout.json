@@ -1,0 +1,222 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\acer\\Desktop\\Work\\global voice - 15th May sandbox\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F62E2EDC-A266-D808-3EFF-DCB381278226}|global voice - 15th May sandbox\\global voice - 15th May sandbox.csproj|c:\\users\\acer\\desktop\\work\\global voice - 15th may sandbox\\global voice - 15th may sandbox\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F62E2EDC-A266-D808-3EFF-DCB381278226}|global voice - 15th May sandbox\\global voice - 15th May sandbox.csproj|solutionrelative:global voice - 15th may sandbox\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F62E2EDC-A266-D808-3EFF-DCB381278226}|global voice - 15th May sandbox\\global voice - 15th May sandbox.csproj|c:\\users\\acer\\desktop\\work\\global voice - 15th may sandbox\\global voice - 15th may sandbox\\global voice - 15th may sandbox.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F62E2EDC-A266-D808-3EFF-DCB381278226}|global voice - 15th May sandbox\\global voice - 15th May sandbox.csproj|solutionrelative:global voice - 15th may sandbox\\global voice - 15th may sandbox.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F62E2EDC-A266-D808-3EFF-DCB381278226}|global voice - 15th May sandbox\\global voice - 15th May sandbox.csproj|c:\\users\\acer\\desktop\\work\\global voice - 15th may sandbox\\global voice - 15th may sandbox\\dtos\\uploadvideodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F62E2EDC-A266-D808-3EFF-DCB381278226}|global voice - 15th May sandbox\\global voice - 15th May sandbox.csproj|solutionrelative:global voice - 15th may sandbox\\dtos\\uploadvideodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F62E2EDC-A266-D808-3EFF-DCB381278226}|global voice - 15th May sandbox\\global voice - 15th May sandbox.csproj|c:\\users\\acer\\desktop\\work\\global voice - 15th may sandbox\\global voice - 15th may sandbox\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F62E2EDC-A266-D808-3EFF-DCB381278226}|global voice - 15th May sandbox\\global voice - 15th May sandbox.csproj|solutionrelative:global voice - 15th may sandbox\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F62E2EDC-A266-D808-3EFF-DCB381278226}|global voice - 15th May sandbox\\global voice - 15th May sandbox.csproj|c:\\users\\acer\\desktop\\work\\global voice - 15th may sandbox\\global voice - 15th may sandbox\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F62E2EDC-A266-D808-3EFF-DCB381278226}|global voice - 15th May sandbox\\global voice - 15th May sandbox.csproj|solutionrelative:global voice - 15th may sandbox\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F62E2EDC-A266-D808-3EFF-DCB381278226}|global voice - 15th May sandbox\\global voice - 15th May sandbox.csproj|c:\\users\\acer\\desktop\\work\\global voice - 15th may sandbox\\global voice - 15th may sandbox\\controllers\\videocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F62E2EDC-A266-D808-3EFF-DCB381278226}|global voice - 15th May sandbox\\global voice - 15th May sandbox.csproj|solutionrelative:global voice - 15th may sandbox\\controllers\\videocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F62E2EDC-A266-D808-3EFF-DCB381278226}|global voice - 15th May sandbox\\global voice - 15th May sandbox.csproj|c:\\users\\acer\\desktop\\work\\global voice - 15th may sandbox\\global voice - 15th may sandbox\\models\\dubbingjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F62E2EDC-A266-D808-3EFF-DCB381278226}|global voice - 15th May sandbox\\global voice - 15th May sandbox.csproj|solutionrelative:global voice - 15th may sandbox\\models\\dubbingjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F62E2EDC-A266-D808-3EFF-DCB381278226}|global voice - 15th May sandbox\\global voice - 15th May sandbox.csproj|c:\\users\\acer\\desktop\\work\\global voice - 15th may sandbox\\global voice - 15th may sandbox\\services\\videomergeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F62E2EDC-A266-D808-3EFF-DCB381278226}|global voice - 15th May sandbox\\global voice - 15th May sandbox.csproj|solutionrelative:global voice - 15th may sandbox\\services\\videomergeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F62E2EDC-A266-D808-3EFF-DCB381278226}|global voice - 15th May sandbox\\global voice - 15th May sandbox.csproj|c:\\users\\acer\\desktop\\work\\global voice - 15th may sandbox\\global voice - 15th may sandbox\\services\\pollyservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F62E2EDC-A266-D808-3EFF-DCB381278226}|global voice - 15th May sandbox\\global voice - 15th May sandbox.csproj|solutionrelative:global voice - 15th may sandbox\\services\\pollyservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F62E2EDC-A266-D808-3EFF-DCB381278226}|global voice - 15th May sandbox\\global voice - 15th May sandbox.csproj|c:\\users\\acer\\desktop\\work\\global voice - 15th may sandbox\\global voice - 15th may sandbox\\services\\whisperservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F62E2EDC-A266-D808-3EFF-DCB381278226}|global voice - 15th May sandbox\\global voice - 15th May sandbox.csproj|solutionrelative:global voice - 15th may sandbox\\services\\whisperservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F62E2EDC-A266-D808-3EFF-DCB381278226}|global voice - 15th May sandbox\\global voice - 15th May sandbox.csproj|c:\\users\\acer\\desktop\\work\\global voice - 15th may sandbox\\global voice - 15th may sandbox\\services\\translateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F62E2EDC-A266-D808-3EFF-DCB381278226}|global voice - 15th May sandbox\\global voice - 15th May sandbox.csproj|solutionrelative:global voice - 15th may sandbox\\services\\translateservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F62E2EDC-A266-D808-3EFF-DCB381278226}|global voice - 15th May sandbox\\global voice - 15th May sandbox.csproj|c:\\users\\acer\\desktop\\work\\global voice - 15th may sandbox\\global voice - 15th may sandbox\\services\\ffmpegservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F62E2EDC-A266-D808-3EFF-DCB381278226}|global voice - 15th May sandbox\\global voice - 15th May sandbox.csproj|solutionrelative:global voice - 15th may sandbox\\services\\ffmpegservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\Work\\global voice - 15th May sandbox\\global voice - 15th May sandbox\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "global voice - 15th May sandbox\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\Work\\global voice - 15th May sandbox\\global voice - 15th May sandbox\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "global voice - 15th May sandbox\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAwBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T04:53:40.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "global voice - 15th May sandbox",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\Work\\global voice - 15th May sandbox\\global voice - 15th May sandbox\\global voice - 15th May sandbox.csproj",
+              "RelativeDocumentMoniker": "global voice - 15th May sandbox\\global voice - 15th May sandbox.csproj",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\Work\\global voice - 15th May sandbox\\global voice - 15th May sandbox\\global voice - 15th May sandbox.csproj",
+              "RelativeToolTip": "global voice - 15th May sandbox\\global voice - 15th May sandbox.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-19T04:53:17.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DubbingJob.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\Work\\global voice - 15th May sandbox\\global voice - 15th May sandbox\\Models\\DubbingJob.cs",
+              "RelativeDocumentMoniker": "global voice - 15th May sandbox\\Models\\DubbingJob.cs",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\Work\\global voice - 15th May sandbox\\global voice - 15th May sandbox\\Models\\DubbingJob.cs",
+              "RelativeToolTip": "global voice - 15th May sandbox\\Models\\DubbingJob.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T04:48:31.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VideoMergeService.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\Work\\global voice - 15th May sandbox\\global voice - 15th May sandbox\\Services\\VideoMergeService.cs",
+              "RelativeDocumentMoniker": "global voice - 15th May sandbox\\Services\\VideoMergeService.cs",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\Work\\global voice - 15th May sandbox\\global voice - 15th May sandbox\\Services\\VideoMergeService.cs",
+              "RelativeToolTip": "global voice - 15th May sandbox\\Services\\VideoMergeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T11:34:05.932Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PollyServices.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\Work\\global voice - 15th May sandbox\\global voice - 15th May sandbox\\Services\\PollyServices.cs",
+              "RelativeDocumentMoniker": "global voice - 15th May sandbox\\Services\\PollyServices.cs",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\Work\\global voice - 15th May sandbox\\global voice - 15th May sandbox\\Services\\PollyServices.cs",
+              "RelativeToolTip": "global voice - 15th May sandbox\\Services\\PollyServices.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T09:04:42.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\Work\\global voice - 15th May sandbox\\global voice - 15th May sandbox\\Program.cs",
+              "RelativeDocumentMoniker": "global voice - 15th May sandbox\\Program.cs",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\Work\\global voice - 15th May sandbox\\global voice - 15th May sandbox\\Program.cs",
+              "RelativeToolTip": "global voice - 15th May sandbox\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T06:26:10.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TranslateService.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\Work\\global voice - 15th May sandbox\\global voice - 15th May sandbox\\Services\\TranslateService.cs",
+              "RelativeDocumentMoniker": "global voice - 15th May sandbox\\Services\\TranslateService.cs",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\Work\\global voice - 15th May sandbox\\global voice - 15th May sandbox\\Services\\TranslateService.cs",
+              "RelativeToolTip": "global voice - 15th May sandbox\\Services\\TranslateService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T06:19:46.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WhisperService.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\Work\\global voice - 15th May sandbox\\global voice - 15th May sandbox\\Services\\WhisperService.cs",
+              "RelativeDocumentMoniker": "global voice - 15th May sandbox\\Services\\WhisperService.cs",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\Work\\global voice - 15th May sandbox\\global voice - 15th May sandbox\\Services\\WhisperService.cs",
+              "RelativeToolTip": "global voice - 15th May sandbox\\Services\\WhisperService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T14:51:40.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\Work\\global voice - 15th May sandbox\\global voice - 15th May sandbox\\appsettings.json",
+              "RelativeDocumentMoniker": "global voice - 15th May sandbox\\appsettings.json",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\Work\\global voice - 15th May sandbox\\global voice - 15th May sandbox\\appsettings.json",
+              "RelativeToolTip": "global voice - 15th May sandbox\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-15T14:49:52.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FFmpegService.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\Work\\global voice - 15th May sandbox\\global voice - 15th May sandbox\\Services\\FFmpegService.cs",
+              "RelativeDocumentMoniker": "global voice - 15th May sandbox\\Services\\FFmpegService.cs",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\Work\\global voice - 15th May sandbox\\global voice - 15th May sandbox\\Services\\FFmpegService.cs",
+              "RelativeToolTip": "global voice - 15th May sandbox\\Services\\FFmpegService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwBUAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T14:07:10.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UploadVideoDto.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\Work\\global voice - 15th May sandbox\\global voice - 15th May sandbox\\DTOs\\UploadVideoDto.cs",
+              "RelativeDocumentMoniker": "global voice - 15th May sandbox\\DTOs\\UploadVideoDto.cs",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\Work\\global voice - 15th May sandbox\\global voice - 15th May sandbox\\DTOs\\UploadVideoDto.cs",
+              "RelativeToolTip": "global voice - 15th May sandbox\\DTOs\\UploadVideoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T13:53:07.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "VideoController.cs",
+              "DocumentMoniker": "C:\\Users\\acer\\Desktop\\Work\\global voice - 15th May sandbox\\global voice - 15th May sandbox\\Controllers\\VideoController.cs",
+              "RelativeDocumentMoniker": "global voice - 15th May sandbox\\Controllers\\VideoController.cs",
+              "ToolTip": "C:\\Users\\acer\\Desktop\\Work\\global voice - 15th May sandbox\\global voice - 15th May sandbox\\Controllers\\VideoController.cs",
+              "RelativeToolTip": "global voice - 15th May sandbox\\Controllers\\VideoController.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAuwGEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T13:48:59.133Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
